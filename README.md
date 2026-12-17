@@ -35,7 +35,7 @@ Month-end invoice commentary is slow and inconsistent: someone compares two invo
 | **Checks** | Tie-outs before the comments are trusted, including the regeneration test. |
 | **House Style & Method** | The materiality rule and the fixed wording rules used to draft each comment. |
 
-**Screens in the demo:** Overview · Review · All Totals · Statistics Tab · Client View · Month in Review · Billing Days · Name Map · Checks · House Style & Method
+**Screens in the Demo:** Overview · Review · All Totals · Statistics Tab · Client View · Month in Review · Billing Days · Name Map · Checks · House Style & Method
 
 ## How It Works
 
@@ -96,4 +96,4 @@ There is no install or build step. All data is embedded in `index.html`, so open
 | [key-person-capacity](https://github.com/athar-karim/key-person-capacity) | Key-Person Capacity Check | [Open](https://athar-karim.github.io/key-person-capacity/) |
 | [athar-karim.github.io](https://github.com/athar-karim/athar-karim.github.io) | Source for the Portfolio Site and All Live Browser Demos | [Open](https://athar-karim.github.io/) |
 
-**Full portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
+**Full Portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
