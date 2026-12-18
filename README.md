@@ -37,6 +37,15 @@ Month-end invoice commentary is slow and inconsistent: someone compares two invo
 
 **Screens in the Demo:** Overview · Review · All Totals · Statistics Tab · Client View · Month in Review · Billing Days · Name Map · Checks · House Style & Method
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Invoiced Totals** | Invoiced totals across all clients, with flags and drafted comments. |
+| **Totals by Invoice Type** | Each client's totals split into volumes, tier rates, minimum top-ups and one-offs. |
+| **Flagged Invoice Changes** | Clients whose invoices changed enough to be flagged for review. |
+| **Line-Level Differences** | For one client, lines only in the new invoice, lines no longer billed, and small differences ignored under the materiality rule. |
+
 ## How It Works
 
 ```text
